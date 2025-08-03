@@ -1,0 +1,15 @@
+{
+  "personalDetails": {
+    "firstName": "Anh",
+    "middleName": "Kieu",
+    "lastName": "Nguyen",
+    "employeeId": "11",
+    "otherId": "0123",
+    "driverLicenseNumber": "222222",
+    "licenseExpiryDate": "2025-12-12",
+    "nationality": "Andorran",
+    "maritalStatus": "Other",
+    "dateOfBirth": "2000-01-01",
+    "gender": "Female"
+  }
+}

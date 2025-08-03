@@ -1,0 +1,10 @@
+{
+  "accountDetail": {
+    "userRole": "Admin",
+    "status": "Enabled",
+    "userName" : "Gii",
+    "employeeName": "Ranga",
+    "password": "Gii00001!",
+    "confirmPassword": "Gii00001!"
+  }
+}
